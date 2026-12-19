@@ -9,7 +9,7 @@ function Navbar() {
         { name: 'Home', path: '/' },
         { name: 'About Us', path: '/about' },
         { name: 'Academics', path: '/academics' },
-        { name: 'Admissions', path: '/admissions' },
+        { name: 'Admission', path: '/admission' },
         { name: 'Contact', path: '/contact' },
     ]
 
@@ -33,7 +33,7 @@ function Navbar() {
                     ))}
                 </div>
                 <Link
-                    to="/admissions" className="hidden lg:inline-block bg-blue-800 text-white px-6 py-3 rounded-md font-semibold hover:bg-red-600 transition-colors duration-300" > Apply Now
+                    to="/admission" className="hidden lg:inline-block bg-blue-800 text-white px-6 py-3 rounded-md font-semibold hover:bg-red-600 transition-colors duration-300" > Apply Now
                 </Link>
                 <button
                     onClick={() => setIsOpen(!isOpen)}
@@ -58,7 +58,7 @@ function Navbar() {
                     ))}
 
                     <Link
-                        to="/admissions"
+                        to="/admission"
                         onClick={() => setIsOpen(false)}
                         className="block text-center bg-blue-800 text-white px-5 py-3 rounded-md hover:bg-red-600 transition" >
                         Apply Now

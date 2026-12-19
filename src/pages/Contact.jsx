@@ -9,9 +9,9 @@ import {
 
 function Contact() {
 
-    const whatsappNumber = '234XXXXXXXXXX'
-    const phoneNumber = '+234XXXXXXXXXX'
-    const emailAddress = 'school@example.com'
+    const whatsappNumber = '2349029324155'
+    const phoneNumber = '+2349054837989'
+    const emailAddress = 'winnersamuc@gmail.com'
 
     // WhatsApp message
     const whatsappMessage = encodeURIComponent(
@@ -90,7 +90,7 @@ function Contact() {
                             </p>
 
                             <a
-                                href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
+                                href={`https://wa.me/${+2349029324155}?text=${whatsappMessage}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-block bg-green-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-green-700 transition"
@@ -122,16 +122,13 @@ function Contact() {
                             </p>
 
                             <a
-                                href={`mailto:${emailAddress}?subject=${emailSubject}&body=${emailBody}`}
+                                href={`mailto:winnersamuc@gmail.com?subject=${emailSubject}&body=${emailBody}`}
                                 className="inline-block bg-blue-800 text-white px-6 py-3 rounded-md font-semibold hover:bg-red-600 transition"
                             >
                                 Send an Email
                             </a>
 
                         </div >
-
-
-                        {/* Phone Call */}
                         < div className="border border-gray-200 rounded-xl p-8 text-center shadow-sm hover:shadow-lg transition" >
 
                             <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
@@ -152,7 +149,7 @@ function Contact() {
                             </p>
 
                             <a
-                                href={`tel:${phoneNumber}`}
+                                href={`tel:${+2349029324155}`}
                                 className="inline-block bg-blue-800 text-white px-6 py-3 rounded-md font-semibold hover:bg-red-600 transition"
                             >
                                 Call the School
@@ -165,9 +162,6 @@ function Contact() {
                 </div >
 
             </section >
-
-
-            {/* Additional Information */}
             < section className="bg-blue-50 py-16 px-6" >
 
                 <div className="max-w-5xl mx-auto">
@@ -177,8 +171,6 @@ function Contact() {
                     </h2>
 
                     <div className="grid md:grid-cols-2 gap-8">
-
-                        {/* School Address */}
                         <div className="bg-white p-7 rounded-xl shadow-sm">
 
                             <MapPin
@@ -193,13 +185,11 @@ function Contact() {
                             <p className="text-gray-600">
                                 Royent Academy, DBS Road.
                                 <br />
-                                [Add complete school address]
+                                Oracle of God ministries, along DBS road,okpanam Asaba Delta State.
                             </p>
 
                         </div>
 
-
-                        {/* Office Hours */}
                         <div className="bg-white p-7 rounded-xl shadow-sm">
 
                             <Clock
@@ -214,7 +204,7 @@ function Contact() {
                             <p className="text-gray-600">
                                 Monday – Friday
                                 <br />
-                                [Add official office hours]
+                                7:30AM - 4:00PM
                             </p>
 
                         </div>

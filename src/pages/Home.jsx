@@ -55,10 +55,9 @@ function Home() {
                     <div className="h-80 md:h-112.5 rounded-2xl overflow-hidden shadow-xl">
 
                         <img
-                            src="/Royent 1.jpeg"
+                            src="/school1.jpeg"
                             alt="Students learning in a classroom"
-                            className="w-full h-full object-cover"
-                        />
+                            className="w-full h-full object-cover" />
 
                     </div>
 
