@@ -17,8 +17,12 @@ function Navbar() {
         <nav className="bg-white shadow-sm sticky top-0 z-50 border-b border-gray-100">
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
                 <Link to="/" className="flex items-center gap-3">
-                    <div className="w-12 h-12 bg-blue-800 rounded-full flex items-center justify-center">
-                        <span className="text-white font-bold text-xl">RA</span>
+                    <div className="w-20 h-20 bg-blue-800 rounded-full flex items-center justify-center">
+                        {/* <span className="text-white font-bold text-xl">RA</span> */}
+                        <img
+                            src="/royent logo.jpeg"
+                            alt="school logo"
+                            className="w-full h-full object-cover" />
                     </div>
                     <div>
                         <h1 className="text-blue-900 font-bold text-xl leading-tight">  ROYENT </h1>
