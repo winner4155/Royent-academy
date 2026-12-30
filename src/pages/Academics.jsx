@@ -25,7 +25,7 @@ function Academics() {
             title: 'School Resumption Announcement',
             category: 'Announcements',
             date: 'January 7, 2027',
-            image: '/images/school-resumption.jpg',
+            image: '/school1.jpeg',
             description: 'Royent Academy announces the resumption of academic activities for the new term.',
             content: 'Dear Parents and Guardians, this is to inform you that academic activities at Royent Academy are scheduled to resume on January 7, 2027. We look forward to welcoming our pupils and students back to school for another exciting and productive term. Parents and guardians are encouraged to make the necessary preparations for resumption.',
             featured: true
@@ -35,7 +35,7 @@ function Academics() {
             title: 'Learning Beyond the Classroom',
             category: 'Daily Activities',
             date: 'Add date',
-            image: '/images/classroom-activity.jpg',
+            image: '/creativity.jpeg',
             description: 'Our pupils engage in interactive classroom activities designed to encourage creativity and practical learning.',
             content: 'Add the full story about the classroom activity here. You can explain what the pupils learnt, the teachers involved and the skills developed during the activity.',
             featured: false
@@ -45,7 +45,7 @@ function Academics() {
             title: 'Developing Confidence Through Debate',
             category: 'Academic News',
             date: 'Add date',
-            image: '/images/debate.jpg',
+            image: '/celebration.jpeg',
             description: 'Debate activities provide pupils with opportunities to develop confidence, communication and critical thinking.',
             content: 'Write more about the debate competition, participating classes, topics discussed and outstanding performances.',
             featured: false
@@ -55,7 +55,7 @@ function Academics() {
             title: 'Promoting Sports and Physical Fitness',
             category: 'School Activities',
             date: 'Add date',
-            image: '/images/sports.jpg',
+            image: '/sport.jpeg',
             description: 'Pupils participate in sporting activities that encourage teamwork, discipline and healthy living.',
             content: 'Share details about the sporting activities, the pupils who participated and memorable moments from the event.',
             featured: false
@@ -65,7 +65,7 @@ function Academics() {
             title: 'Celebrating Creativity and Talent',
             category: 'School Activities',
             date: 'Add date',
-            image: '/images/creative-arts.jpg',
+            image: '/Royent 1.jpeg',
             description: 'Our learners explore their creative abilities through arts, crafts, music and other activities.',
             content: 'Tell visitors about the creative activities and the wonderful talents displayed by the pupils.',
             featured: false
